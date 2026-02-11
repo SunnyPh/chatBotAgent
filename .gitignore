@@ -1,4 +1,5 @@
-__pycache__/
 .env
+__pycache__/
 *.log
 agent_memory.json
+langchain_agent_project/
