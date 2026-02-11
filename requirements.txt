@@ -1,0 +1,9 @@
+langchain
+langchain_openai
+langchain_community
+langchain_classic
+python-dotenv
+python-telegram-bot
+pillow
+numexpr
+pytz
